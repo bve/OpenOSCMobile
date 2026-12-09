@@ -1,0 +1,79 @@
+name: Support request
+description: Ask for help with OpenOSC Mobile, or ask a general privacy question.
+title: "[Support] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Anyone can read it, together with your GitHub username.
+        Share only the minimum: the app version and anonymised steps.
+        **Do not include** your email address, name, IP addresses, instrument serial numbers, purchase or Apple Account details, measurements, files, screenshots with personal information or raw logs.
+        Billing and refunds are handled by Apple. See the [Privacy Policy](https://github.com/bve/OpenOSCMobile/blob/main/PRIVACY.md).
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Type of request
+      options:
+        - Question about using the app
+        - Connection problem
+        - Something does not work as expected
+        - Support Development (support purchases)
+        - General privacy question
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: About in the app (from the connection screen, or Device → About).
+      placeholder: "e.g. 0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: iOS/iPadOS version (optional)
+      placeholder: "e.g. iOS 18.2"
+    validations:
+      required: false
+  - type: input
+    id: device-model
+    attributes:
+      label: iPhone or iPad model (optional)
+      placeholder: "e.g. iPhone 15"
+    validations:
+      required: false
+  - type: input
+    id: instrument
+    attributes:
+      label: Instrument model and firmware version (optional)
+      description: Device → Instrument in the app. Do not include the serial number.
+      placeholder: "e.g. ZT703S, firmware 0.23.20"
+    validations:
+      required: false
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection (optional)
+      options:
+        - Demo mode
+        - Wi-Fi TCP
+        - Wi-Fi WebSocket
+        - Not sure
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What you did, step by step, what you expected and what happened. Use anonymised steps; no addresses, serial numbers, measurements or logs.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public issue
+      options:
+        - label: I understand that this issue is public and I have not included personal data, serial numbers, IP addresses, purchase details, measurements, files or logs.
+          required: true

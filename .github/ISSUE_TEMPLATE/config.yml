@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy Policy
+    url: https://github.com/bve/OpenOSCMobile/blob/main/PRIVACY.md
+    about: How OpenOSC Mobile handles data, and how public support requests work.
