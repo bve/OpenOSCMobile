@@ -6,11 +6,11 @@ This Privacy Policy describes how the OpenOSC Mobile app for iPhone and iPad ("t
 
 ## Who we are
 
-The OpenOSC Mobile project ([bve](https://github.com/bve)) maintains the app. For general privacy questions, choose "General privacy question" in the [support form](https://github.com/bve/OpenOSCMobile/issues/new?template=support.yml). Please read [Support requests on GitHub](#support-requests-on-github) before using it.
+The OpenOSC Mobile project ([bve](https://github.com/bve)) maintains the app. For privacy questions, email [stretch_dorsal.94@icloud.com](mailto:stretch_dorsal.94@icloud.com).
 
 ## Summary
 
-The app connects directly to the measurement instrument you select. It has no user accounts, advertising, analytics, tracking or developer server. The developer does not collect data through the app. The separate GitHub support form is described below.
+The app connects directly to the measurement instrument you select. It has no user accounts, advertising, analytics, tracking or developer server. The developer does not collect data through the app. You can separately choose to contact support by email or through GitHub.
 
 ## Data processed on your device
 
@@ -57,6 +57,10 @@ Every feature of the app is free. On iOS/iPadOS 18 or later, four optional suppo
 
 Purchases, refunds and Ask to Buy are processed by Apple. We do not receive your payment details or your Apple Account information.
 
+## Support by email
+
+When you email us, we receive your email address and the information you choose to include. We use it to answer and resolve your request. We keep correspondence as needed to handle your request and meet applicable legal obligations.
+
 ## Support requests on GitHub
 
 Support requests are voluntary and separate from the app: the app never sends anything to GitHub.
@@ -72,4 +76,4 @@ We will publish any changes to this policy in this file with a new date. The his
 
 ## Contact
 
-The OpenOSC Mobile project ([bve](https://github.com/bve)), through the [support form](https://github.com/bve/OpenOSCMobile/issues/new?template=support.yml).
+Email [stretch_dorsal.94@icloud.com](mailto:stretch_dorsal.94@icloud.com) for support or privacy questions. You can also use the [GitHub support form](https://github.com/bve/OpenOSCMobile/issues/new?template=support.yml) for a public request.

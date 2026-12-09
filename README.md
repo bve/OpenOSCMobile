@@ -6,12 +6,14 @@ Use this page for setup and troubleshooting, or read the [Privacy Policy](PRIVAC
 
 ## Ask for help
 
-**[Open a support request](https://github.com/bve/OpenOSCMobile/issues/new?template=support.yml)**
+For direct support or a privacy question, email [stretch_dorsal.94@icloud.com](mailto:stretch_dorsal.94@icloud.com).
+
+For a public question or bug report, [open a GitHub support request](https://github.com/bve/OpenOSCMobile/issues/new?template=support.yml).
 
 - The form creates a GitHub issue. **Issues are public**: anyone can read them.
 - You need a GitHub account to submit the form.
 - Share only the minimum: app version and anonymised steps. **Do not include** your email address, name, IP addresses, instrument serial numbers, purchase or Apple Account details, measurements, files, screenshots with personal information or raw logs.
-- For a question about privacy, choose "General privacy question" in the form. See the [Privacy Policy](PRIVACY.md) for how the app handles data.
+- The [Privacy Policy](PRIVACY.md) describes what happens when you contact us.
 
 ## Try the app without hardware
 
